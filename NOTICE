@@ -1,0 +1,24 @@
+stronghold2-recomp is distributed under the GNU General Public License,
+version 2 or later (LICENSE).
+
+The engine in engine/ and the tests in tests/engine/ come from scimitar-recomp
+(https://github.com/T01iK/scimitar-recomp, GPL-2.0-or-later), copied from its
+commit e3f10a6 together with changes made for this port:
+
+- translator (engine/recomp): setjmp and longjmp across translated code; flags
+  passed back by small helper functions on return; bytes after a call that does
+  not return, including far-call junk, no longer drop the function; movntq;
+  indexed lookups for images with many sections.
+- runtime (engine/runtime): guest setjmp/longjmp; exact single- and
+  double-precision x87 arithmetic on the host FPU; call tracing switches.
+- Windows layer (engine/platform/win32): prelinked guest DLLs (LoadLibrary,
+  GetProcAddress, DllMain order), CreateFileMapping lifetimes, a read-only OLE
+  compound-file reader (StgOpenStorage), the hardware mouse cursor, and the
+  KERNEL32, USER32 and DirectSound calls Stronghold 2 makes.
+- Direct3D 9 (engine/platform/win32, engine/platform/src): the fixed-function
+  pipeline as generated shaders, Shader Model 1 and 2 bytecode, FVF vertex
+  formats, state block capture, the implicit swap chain, vertex shader
+  textures.
+
+Stronghold 2 is not included and is not covered by this license: it remains
+Firefly Studios' work, and a legally obtained copy is needed.
