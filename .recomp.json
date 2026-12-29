@@ -1,0 +1,36 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Stronghold 2",
+  "wikidata": "Q1414295",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "project": "stronghold2-recomp",
+  "status": "in-progress",
+  "targets": ["macOS"],
+  "toolchain": "scimitar-recomp",
+  "approach": "Static recompilation of the x86 game code, its engine DLLs and D3DX to C++, built as native arm64, with Direct3D 9 on Metal",
+  "started": "2026-12-08",
+  "original": {
+    "region": "World",
+    "revision": "Steam Edition (2020 build)",
+    "serial": "40960",
+    "files": [
+      {
+        "name": "Stronghold2.exe",
+        "sha1": "4e0f4d29cd5cb553b9cdb6d2149b7c37325281eb",
+        "size": 14208000
+      }
+    ]
+  },
+  "maintainers": [
+    { "name": "xeij", "link": "https://github.com/xeij" }
+  ],
+  "help": [
+    "Testing on other Apple silicon Macs",
+    "Playing a campaign or skirmish through to the end and reporting what breaks"
+  ],
+  "links": [
+    { "label": "Technical notes", "url": "https://github.com/xeij/stronghold2-recomp/blob/main/docs/SH2_WINDOWS.md" }
+  ],
+  "notes": "Apple silicon Macs only. Menus, videos and Kingmaker levels run, played by hand on one Mac; nothing has been played end to end yet. Multiplayer, achievements and the workshop are off. Builds from source with the player's own Steam copy; there is no binary release."
+}
